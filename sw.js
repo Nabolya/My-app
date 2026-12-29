@@ -1,7 +1,9 @@
 // SkyLife Service Worker — v1.0
-const CACHE_NAME = 'skylife-v1';
+const CACHE_NAME = 'skylife-v2';
 const ASSETS = [
   './index.html',
+  './style.css',
+  './script.js',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
